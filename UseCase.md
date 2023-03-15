@@ -1,2 +1,2 @@
 ## Диаграмма прецедентов использования
-<img width="377" alt="image" src="https://user-images.githubusercontent.com/113756994/225233731-222eb10d-caf5-4dc0-b1f9-51a3f320bd63.png">
+<img width="414" alt="image" src="https://user-images.githubusercontent.com/113756994/225259258-a3e50cc2-8e5c-4a0b-b4c2-2706e9016baf.png">
